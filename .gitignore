@@ -1,0 +1,41 @@
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+terraform.tfvars
+terraform.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ansible local configuration
+ansible/inventory/hosts.yml
+ansible/inventory/*.retry
+ansible/vault-password-file
+
+# SSH private keys and credentials
+*.pem
+*.key
+id_rsa
+id_ed25519
+.aws/
+.env
+.env.*
+
+# Preserve safe examples
+!terraform.tfvars.example
+!ansible/inventory/hosts.yml.example
