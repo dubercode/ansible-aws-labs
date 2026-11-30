@@ -43,9 +43,9 @@ AWS Systems Manager, and CI/CD automation.
 
 | Lab | Topic | Status |
 |---|---|---|
-| 01 | Ansible Fundamentals | In Progress |
+| 01 | Ansible Fundamentals | Completed |
 | 02 | Playbooks and Handlers | Completed |
-| 03 | Roles and Reusability | Planned |
+| 03 | Roles and Reusability | Completed |
 | 04 | AWS Dynamic Inventory | Planned |
 | 05 | Security Hardening and Vault | Planned |
 | 06 | Docker Deployment | Planned |

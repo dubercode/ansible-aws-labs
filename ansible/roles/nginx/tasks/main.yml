@@ -1,0 +1,26 @@
+
+---
+- name: Update apt package cache
+  ansible.builtin.apt:
+    update_cache: true
+    cache_valid_time: "{{ nginx_apt_cache_valid_time }}"
+
+- name: Install Nginx
+  ansible.builtin.apt:
+    name: "{{ nginx_package_name }}"
+    state: present
+
+- name: Ensure Nginx service is enabled and running
+  ansible.builtin.service:
+    name: "{{ nginx_service_name }}"
+    state: started
+    enabled: true
+
+- name: Deploy custom Nginx index page
+  ansible.builtin.template:
+    src: "{{ nginx_index_template }}"
+    dest: "{{ nginx_document_root }}/index.html"
+    owner: "{{ nginx_index_owner }}"
+    group: "{{ nginx_index_group }}"
+    mode: "{{ nginx_index_mode }}"
+  notify: Reload Nginx

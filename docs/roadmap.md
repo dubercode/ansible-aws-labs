@@ -44,18 +44,19 @@ Objectives:
 - [x] Verify HTTP response.
 - [x] Validate idempotency through repeated execution.
 
-
 ## Lab 03 — Ansible Roles
 
-Status: Planned
+Status: Completed
 
-Objectives:
-
-- Create reusable Ansible roles.
-- Understand role directory structure.
-- Manage defaults and variables.
-- Implement Jinja2 templates.
-- Separate application configuration from orchestration.
+- [x] Create reusable Ansible roles.
+- [x] Understand role directory structure.
+- [x] Manage defaults and variables.
+- [x] Implement Jinja2 templates.
+- [x] Separate application configuration from orchestration.
+- [x] Validate handler execution.
+- [x] Validate idempotency.
+- [x] Validate HTTP response.
+- [x] Document implementation and results.
 
 ## Lab 04 — AWS Dynamic Inventory
 

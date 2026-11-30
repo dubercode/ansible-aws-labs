@@ -1,4 +1,6 @@
 
+<!-- Lab 03: Handler execution validation -->
+<!-- Lab 03: Handler reload test v2 -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -52,9 +54,9 @@
         <p class="status">Nginx is running successfully.</p>
 
         <section class="metadata">
-            <p>Managed Host: {{ ansible_hostname }}</p>
-            <p>Operating System: {{ ansible_distribution }} {{ ansible_distribution_version }}</p>
-            <p>Architecture: {{ ansible_architecture }}</p>
+            <p>Managed Host: {{ ansible_facts.hostname }}</p>
+            <p>Operating System: {{ ansible_facts.distribution }} {{ ansible_facts.distribution_version }}</p>
+            <p>Architecture: {{ ansible_facts.architecture }}</p>
             <p>Environment: AWS EC2</p>
         </section>
     </main>

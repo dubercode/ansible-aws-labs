@@ -1,0 +1,17 @@
+
+---
+# Package and service configuration
+nginx_package_name: nginx
+nginx_service_name: nginx
+
+# Web server configuration
+nginx_document_root: /var/www/html
+nginx_index_template: index.html.j2
+
+# File ownership and permissions
+nginx_index_owner: root
+nginx_index_group: root
+nginx_index_mode: "0644"
+
+# Package manager configuration
+nginx_apt_cache_valid_time: 3600
