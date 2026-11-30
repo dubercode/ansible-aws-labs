@@ -21,23 +21,29 @@ Objectives:
 
 Remaining documentation and evidence:
 
-- [ ] Execute additional ad-hoc commands.
-- [ ] Collect Ansible Facts.
-- [ ] Publish execution evidence.
+- [x] Execute additional ad-hoc commands.
+- [x] Collect Ansible Facts.
+- [x] Publish execution evidence.
+
 
 ## Lab 02 — Playbooks and Handlers
 
-Status: Planned
+Status: Completed
 
 Objectives:
 
-- Understand YAML playbook structure.
-- Learn Plays, Tasks, and Modules.
-- Install and configure Nginx.
-- Use privilege escalation with become.
-- Implement handlers.
-- Understand idempotency.
-- Validate playbooks using syntax-check and check mode.
+- [x] Understand YAML playbook structure.
+- [x] Implement Plays, Tasks, and Modules.
+- [x] Install Nginx using ansible.builtin.apt.
+- [x] Configure service state using ansible.builtin.service.
+- [x] Implement privilege escalation with become.
+- [x] Deploy HTML using Jinja2 templates.
+- [x] Implement handlers using notify.
+- [x] Reload Nginx when the template changes.
+- [x] Validate playbook syntax.
+- [x] Verify HTTP response.
+- [x] Validate idempotency through repeated execution.
+
 
 ## Lab 03 — Ansible Roles
 

@@ -15,16 +15,24 @@
       ansible.builtin.apt:
         name: nginx
         state: present
-      notify: Restart Nginx
 
-    - name: Ensure Nginx is enabled and running
+    - name: Ensure Nginx service is enabled and running
       ansible.builtin.service:
         name: nginx
         state: started
         enabled: true
 
+    - name: Deploy custom Nginx index page
+      ansible.builtin.template:
+        src: ../templates/index.html.j2
+        dest: /var/www/html/index.html
+        owner: root
+        group: root
+        mode: "0644"
+      notify: Reload Nginx
+
   handlers:
-    - name: Restart Nginx
+    - name: Reload Nginx
       ansible.builtin.service:
         name: nginx
-        state: restarted
+        state: reloaded
